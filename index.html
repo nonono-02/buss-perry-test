@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BPAT — Buss–Perry Aggression Test</title>
+  <meta name="description" content="A short, privacy-friendly version of the Buss–Perry Aggression Questionnaire." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+
+  <div class="page">
+    <div class="deco-ribbon" aria-hidden="true"></div>
+    <span class="spark spark-1" aria-hidden="true"></span>
+    <span class="spark spark-2" aria-hidden="true"></span>
+    <span class="spark spark-3" aria-hidden="true"></span>
+
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="BPAT home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>BPAT</span>
+      </a>
+      <a class="nav-link" href="results.html">
+        Check a result
+        <span class="arrow arrow-small" aria-hidden="true"></span>
+      </a>
+    </header>
+
+    <main class="home-main">
+      <section class="home-left" aria-labelledby="homeTitle">
+        <h1 id="homeTitle">BUSS PERRY AGGRESSION TEST</h1>
+
+        <div class="home-actions">
+          <a class="btn btn-primary" href="questionnaire.html">
+            Take the test
+            <span class="arrow" aria-hidden="true"></span>
+          </a>
+          <a class="text-link" href="results.html">I have a result code</a>
+        </div>
+      </section>
+
+      <section class="home-middle" aria-label="More information">
+        <button class="info-card info-orange" type="button" data-modal="learnModal">
+          <h2>Learn more about it...</h2>
+          <span class="card-arrow" aria-hidden="true"></span>
+        </button>
+
+        <button class="info-card info-blue" type="button" data-modal="whoModal">
+          <h2>who is behind this?</h2>
+          <span class="card-arrow" aria-hidden="true"></span>
+        </button>
+      </section>
+
+      <aside class="scene" aria-label="Decorative landscape illustration">
+        <div class="cloud cloud-a"></div>
+        <div class="cloud cloud-b"></div>
+        <div class="hill hill-back"></div>
+        <div class="hill hill-front"></div>
+      </aside>
+    </main>
+  </div>
+
+  <div class="modal" id="learnModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="learnTitle">
+      <button class="modal-close" type="button" aria-label="Close">&times;</button>
+      <p class="eyebrow">About the test</p>
+      <h2 id="learnTitle">Four ways aggression can show up.</h2>
+      <p>
+        The Buss–Perry Aggression Questionnaire is a 29-item self-report measure.
+        It looks at physical aggression, verbal aggression, anger, and hostility.
+        Each item is rated from 1 to 5.
+      </p>
+      <ul class="modal-list">
+        <li><strong>Physical:</strong> readiness to use force or confront someone bodily.</li>
+        <li><strong>Verbal:</strong> how directly and forcefully you argue.</li>
+        <li><strong>Anger:</strong> how quickly irritation arrives and how long it stays.</li>
+        <li><strong>Hostility:</strong> suspicion, resentment, and expected ill intent.</li>
+      </ul>
+      <p class="modal-note">
+        This site is an independent, educational version. It is not a diagnosis and
+        should not replace a conversation with a qualified professional.
+      </p>
+      <p class="modal-source">
+        Question wording is based on the public questionnaire guides at
+        <a href="https://casrai.org/guides/buss-perry-aggression-questionnaire" target="_blank" rel="noopener noreferrer">CASRAI</a>
+        and
+        <a href="https://novopsych.com/assessments/formulation/buss-perry-aggression-questionnaire-bpaq/" target="_blank" rel="noopener noreferrer">NovoPsych</a>.
+      </p>
+    </div>
+  </div>
+
+  <div class="modal" id="whoModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="whoTitle">
+      <button class="modal-close" type="button" aria-label="Close">&times;</button>
+      <p class="eyebrow">Who is behind this?</p>
+      <h2 id="whoTitle">A small static tool, built for quick reflection.</h2>
+      <p>
+        The questionnaire was developed by Arnold H. Buss and Mark Perry in 1992.
+        This implementation is an independent web version made for self-reflection.
+      </p>
+      <p>
+        Everything runs in your browser. Answers are not uploaded, and there is no
+        database. Your result is reduced to a five-letter code so you can look it
+        up again without creating an account.
+      </p>
+      <p class="modal-source">
+        Source references:
+        <a href="https://casrai.org/guides/buss-perry-aggression-questionnaire" target="_blank" rel="noopener noreferrer">CASRAI guide</a>
+        and
+        <a href="https://novopsych.com/assessments/formulation/buss-perry-aggression-questionnaire-bpaq/" target="_blank" rel="noopener noreferrer">NovoPsych BPAQ</a>.
+      </p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

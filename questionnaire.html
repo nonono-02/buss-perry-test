@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Questionnaire — BPAT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="quiz">
+
+  <div class="page quiz-page">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="BPAT home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>BPAT</span>
+      </a>
+      <a class="nav-link" href="index.html">Exit</a>
+    </header>
+
+    <main class="quiz-main">
+      <div class="quiz-meta">
+        <span id="progressText">Question 01 / 29</span>
+        <span>Buss–Perry Aggression Questionnaire</span>
+      </div>
+
+      <div class="progress-track" id="progressTrack" role="progressbar" aria-label="Test progress" aria-valuemin="0" aria-valuemax="29" aria-valuenow="0">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+
+      <div class="question-stage">
+        <section class="question-card" id="questionCard" aria-live="polite"></section>
+      </div>
+    </main>
+  </div>
+
+  <noscript>
+    <p class="noscript-message">This questionnaire needs JavaScript to run.</p>
+  </noscript>
+
+  <script src="app.js"></script>
+</body>
+</html>
